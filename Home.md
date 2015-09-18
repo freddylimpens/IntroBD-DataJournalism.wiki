@@ -3,6 +3,6 @@ Bienvenu dans l'espace ressources du cours d'introduction aux bases de données 
 ***
 
 
-# 1. (2x2h) Collecter et Manipuler des données
+### [Séance 1. (2x2h) Collecter et Manipuler des données](Séance1)
 
-# Annexe1 : Sources de données et outils de manipulation et visualisation
+### [Annexe1 : Sources de données et outils de manipulation et visualisation](Annexe1)
