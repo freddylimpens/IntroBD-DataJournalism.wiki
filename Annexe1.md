@@ -5,9 +5,7 @@ Résultats des élections: [Présidentielles 2012](https://www.data.gouv.fr/fr/d
 [Monuments historiques en France](https://www.data.gouv.fr/fr/datasets/monuments-historiques-liste-des-immeubles-proteges-au-titre-des-monuments-historiques/)  
 [Etude sur la consommation de traitements contre la dysfonction érectile](https://www.data.gouv.fr/fr/datasets/etude-sur-la-consommation-de-traitements-contre-la-dysfonction-erectile/)
 * **Sncf**: https://ressources.data.sncf.com/explore/  
-Exemples:  
-[Satisfaction des gares](https://ressources.data.sncf.com/explore/dataset/barometre-client/?tab=metas)  
-[Pianos dans les gares](https://ressources.data.sncf.com/explore/dataset/gares-pianos/)  
+Exemples:[Satisfaction Clients dans les gares](https://ressources.data.sncf.com/explore/dataset/barometre-client/?tab=metas), [Pianos dans les gares](https://ressources.data.sncf.com/explore/dataset/gares-pianos/)  
 * **Nord - Pas de Calais** : http://opendata.nordpasdecalais.fr/  
 donnnées "sociales" intéressantes par ex. [Développement Humain communal (IDH-4) pour l'année 2009](http://opendata.nordpasdecalais.fr/dataset/indicateur-de-developpement-humain-communal-idh-4-en-2009/resource/e0efab89-5e40-4d59-8b78-280a3edcff47)
 * **Ville d'Issy les Moulinaux** : https://data.issy.com
