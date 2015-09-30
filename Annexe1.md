@@ -12,3 +12,9 @@ donnnées "sociales" intéressantes par ex. [Développement Humain communal (IDH
 
 # Outils de manipulation, visualisation
 * [cartodb.com](https://cartodb.com/)
+
+# Exemple de Data Journalisme
+* DataGueule, web série
+
+# Autres resources
+[Mooc sur le BigData a travers le cinéma](https://openclassrooms.com/courses/comprendre-le-big-data-a-travers-les-films-de-cinema)
