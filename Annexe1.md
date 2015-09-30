@@ -12,9 +12,14 @@ donnnées "sociales" intéressantes par ex. [Développement Humain communal (IDH
 
 ## Outils de manipulation, visualisation
 * [cartodb.com](https://cartodb.com/)
+* [DataWrapper](https://datawrapper.de/gallery/by/vis/maps)
+* [OpenRefine](http://openrefine.org/)
 
 ## Exemple de Data Journalisme
-* DataGueule, web série
+* [Data-journalists are the new punks: Simon Rogers at TEDxPantheonSorbonne](https://www.youtube.com/watch?v=h2zbvmXskSE)
+* [Le data-journalisme, la Nouvelle Vague du journalisme](https://www.youtube.com/watch?v=5oSuA_bDn9Q)
+* [Infographie dynamique, The Guardian](http://wheredoesmymoneygo.org/dailybread.html)
+* DataGueule, web série France TV
 
 ## Autres resources
 [Mooc sur le BigData a travers le cinéma](https://openclassrooms.com/courses/comprendre-le-big-data-a-travers-les-films-de-cinema)
