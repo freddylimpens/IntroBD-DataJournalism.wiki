@@ -6,10 +6,16 @@ Dans cette séance nous allons aborder la notion de données en explorant tout d
 Une base de données est un dispositif technologique permettant de stocker et récupérer des données brutes. Sur internet, les informations délivrées *aux clients* (votre navigateur) par un *serveur* (ceux de Facebook, Google, Lemonde.fr, Wikipedia.fr, etc.) proviennent toujours d'une base de données:  
 ![](http://static.commentcamarche.net/www.commentcamarche.net/pictures/bdd-images-basecs.gif)  
 
-Cette vision est cependant très schématique, car les bases de données sont maintenant organisés en des architectures distribuées très complexes, et certainement plus situées sur une (grosse) machine mais dans ce qu'on appelle le "cloud".
+ **Intermède participatif** : Les bases de données sont présentes partout. Donner des exemples de domaines d'activités où dont utilisés des DB et pour quel type de données.  
+  
+Cette vision est cependant très schématique, le terme *"base de données"* étant très générique, car les bases de données sont maintenant organisés en des architectures très complexes et distribuées dans ce qu'on appelle le "cloud computing".
 
-Malgré ces évolutions récentes, une base de donnée est définie par son modèle de données détaillant les liens entre ses éléments. Voici par exemple le modèle de donnée du logiciel de WikiPedia:
+Malgré ces évolutions récentes, une base de donnée reste définie par son modèle de données détaillant les liens entre ses éléments. Voici par exemple le modèle de donnée du logiciel de WikiPedia:
 ![](https://upload.wikimedia.org/wikipedia/commons/2/2c/Mediawiki_dbschema.svg)
+
+Dans ce dernier cas, on peut découper la complexité de cette représentation à l'aide de "tableaux", exactement comme ceux que vous manipuler dans un logiciel de feuille de calcul. On les appelle plus souvent "tables" dans le jargon. Une table peut représenter par exemple un aspect d'une "entité" du modèle ou une "relation" entre les différentes entités. C'est précisément l'exploitation et la manipulation de ces relations que permettent les bases de données dites "relationnelles", inventées dans les années 70:
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Relational_key_SVG.svg/300px-Relational_key_SVG.svg.png)  
+Tout repose ici sur l'usage d'une "clé unique" qui identifie chaque entité (ici des personnes que l'on décrit à travers différentes tables: une pour  
 
 ## 1. Collecter les données
 
