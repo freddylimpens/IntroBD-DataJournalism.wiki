@@ -1,6 +1,7 @@
 # Séance 1. (2x2h) Collecter et Manipuler des données
 
 Dans cette séance nous allons aborder la notion de données en explorant tout d'abord le monde de l'open data et des possibilités que cette tendance apporte. Nous aborderons ensuite les premières notions de représentation des données avant d'introduire un outils permettant de les manipuler et de les visualiser.
+lien prise de notes collective : https://oae.univ-lille3.fr/content/lille3/Ey6qIPD1g
 
 ## Notions de bases
 Une base de données est un dispositif technologique permettant de stocker et récupérer des données brutes. Sur internet, les informations délivrées *aux clients* (votre navigateur) par un *serveur* (ceux de Facebook, Google, Lemonde.fr, Wikipedia.fr, etc.) proviennent toujours d'une base de données:  
