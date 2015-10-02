@@ -32,5 +32,7 @@ Exploration des différents jeux de données disponibles: sites institutionnels,
 * récupérer le jeu de données "Baromètre satisfaction client en gare"
 * ouvrir le fichier excel, récupérer (c/c) les valeurs des 2 colonnes : nom de la gare, valeur de satisfaction globale
 * créer un fichier csv et y coller ces 2 col. 
+* récupérer le fichier "referentiel gare voyageurs" sur data.sncf.com
+* normalement le fichier est géocodé par rapport à la colonne "commune", sinon, le faire manuellement en cliquant sur le bouton orange "geo" a côté de la colonne the_geom
 
 
