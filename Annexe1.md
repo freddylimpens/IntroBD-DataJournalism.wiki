@@ -16,9 +16,9 @@ donnnées "sociales" intéressantes par ex. [Développement Humain communal (IDH
 * [**INSEE**](http://www.insee.fr/fr/bases-de-donnees/): stat globales, données démographiques, stats économiques, etc.
 
 ## Outils de manipulation, visualisation
-* [cartodb.com](https://cartodb.com/)
-* [DataWrapper](https://datawrapper.de/gallery/by/vis/maps)
-* [OpenRefine](http://openrefine.org/)
+* [cartodb.com](https://cartodb.com/) Cartographie et fusion de tableaux. Voir aussi [les tutoriaux (en anglais)](http://docs.cartodb.com/tutorials.html)
+* [DataWrapper](https://datawrapper.de/gallery/by/vis/maps) Cartographie et graphiques
+* [OpenRefine](http://openrefine.org/) Traitement de données
 
 ## Exemple de Data Journalisme
 * [Data-journalists are the new punks: Simon Rogers at TEDxPantheonSorbonne](https://www.youtube.com/watch?v=h2zbvmXskSE)
