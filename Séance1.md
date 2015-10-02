@@ -26,3 +26,11 @@ Exploration des différents jeux de données disponibles: sites institutionnels,
 ## 2. Représenter les données
 '
 ## 3. Manipuler les données avec CartoDB
+* aller suur cartodb.com
+* se creer un compte
+* aller sur https://ressources.data.sncf.com
+* récupérer le jeu de données "Baromètre satisfaction client en gare"
+* ouvrir le fichier excel, récupérer (c/c) les valeurs des 2 colonnes : nom de la gare, valeur de satisfaction globale
+* créer un fichier csv et y coller ces 2 col. 
+
+
