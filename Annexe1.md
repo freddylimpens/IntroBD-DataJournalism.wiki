@@ -19,6 +19,7 @@ donnnées "sociales" intéressantes par ex. [Développement Humain communal (IDH
 * [cartodb.com](https://cartodb.com/) Cartographie et fusion de tableaux. Voir aussi [les tutoriaux (en anglais)](http://docs.cartodb.com/tutorials.html)
 * [DataWrapper](https://datawrapper.de/gallery/by/vis/maps) Cartographie et graphiques
 * [OpenRefine](http://openrefine.org/) Traitement de données
+* [LatLong.net](http://www.latlong.net/convert-address-to-lat-long.html) utile pour retrouver les latitudes et longitudes à partir d'une adresse
 
 ## Exemple de Data Journalisme
 * [Data-journalists are the new punks: Simon Rogers at TEDxPantheonSorbonne](https://www.youtube.com/watch?v=h2zbvmXskSE)
