@@ -32,6 +32,7 @@ donnnées "sociales" intéressantes par ex. [Développement Humain communal (IDH
 * [Infographie dynamique, The Guardian](http://wheredoesmymoneygo.org/dailybread.html)
 * DataGueule, web série France TV
 * [Le paludisme dans le monde, lemonde.fr](http://www.lemonde.fr/les-decodeurs/visuel/2015/04/25/infographie-le-paludisme-dans-le-monde_4622254_4355770.html)
+* [Discours politiques](http://www.vie-publique.fr/discours/)
 
 ## Autres resources
 [Mooc sur le BigData a travers le cinéma](https://openclassrooms.com/courses/comprendre-le-big-data-a-travers-les-films-de-cinema)
