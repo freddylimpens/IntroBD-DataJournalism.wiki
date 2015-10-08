@@ -44,7 +44,8 @@ Nous verrons par la suite d'autres formats courants, notamment ceux dédiés aux
 * récupérer le fichier "referentiel gare voyageurs" sur data.sncf.com
 * normalement le fichier est géocodé par rapport à la colonne "commune", sinon, le faire manuellement en cliquant sur le bouton orange "geo" a côté de la colonne the_geom
 * opérer la fusion des 2 datasets ainsi créés en choisissant pour chaque jeus de données la colonne donnant le nom des gares
-* une fois la fusion effectuée, faite la requête SQL permettant de ne voir que les gares qui ont un chiffre de satisfaction.
+* une fois la fusion effectuée, faite la requête SQL permettant de ne voir que les gares qui ont un chiffre de satisfaction:  
+``SELECT * FROM voyageurs_merge WHERE satisfaction_globale IS NOT NULL``
 * Trouver des représentations qui permettent de visualiser instantanément les gares ayant le meilleure indice de satisfaction
-
+* inspecter les résultat, et compter combien de résultats sont affichés par rapport aux nombres de gares pour lesquelles vous avez un chiffre de satisfaction. Que constatez-vous ? Pourquoi ? (aidez-vous de requêtes SQL pour compter les résultats)
 
