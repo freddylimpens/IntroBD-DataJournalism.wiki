@@ -24,7 +24,10 @@ Les bases de données relationnelles sont encore aujourd'hui incontournables et 
 
 Exploration des différents jeux de données disponibles: sites institutionnels, opendata, etc.
 ## 2. Représenter les données
-'
+Différents formats sont utilisés dans le domaine de l'OpenData. NOus avons vu ensemble cette séance:
+* le .CSV (Comma Separated Value): c'est un format texte, i.e ouvrable dans n'importe quel bon éditeur texte puisqu'il n'inclue pas de mise en forme à la différence des formats   traitement de text (ODT, DOC, etc). Un fichier CSV est essentiellement un tableau dans lequel:
+> les valeurs pour les différentes colonnes sont séparés par un signe que l'on choisit la 1ère fois que l'on enregistre le fichier. Un conseil: éviter de choisir la `,` car en France c'est le signe qui sépare les décimales des nombres, donc il y a risque de se retrouver avec 2 colonnes différentes pour les entiers et le décimales d'un nombre à virgule, ex: 12,5 => 12 et 5 dans 2 colonnes séparées. Un signe couramment employé est le `;` ou la tabulation 
+
 ## 3. Manipuler les données avec CartoDB
 * aller suur cartodb.com
 * se creer un compte
