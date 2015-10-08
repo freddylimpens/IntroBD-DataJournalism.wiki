@@ -22,6 +22,10 @@ donnnées "sociales" intéressantes par ex. [Développement Humain communal (IDH
 * [OpenRefine](http://openrefine.org/) Traitement de données
 * [LatLong.net](http://www.latlong.net/convert-address-to-lat-long.html) utile pour retrouver les latitudes et longitudes à partir d'une adresse
 
+## Resources, tutoriaux SQL
+* http://sqlzoo.net/wiki/SELECT_basics
+* http://www.w3schools.com/sql/
+
 ## Exemple de Data Journalisme
 * [Data-journalists are the new punks: Simon Rogers at TEDxPantheonSorbonne](https://www.youtube.com/watch?v=h2zbvmXskSE)
 * [Le data-journalisme, la Nouvelle Vague du journalisme](https://www.youtube.com/watch?v=5oSuA_bDn9Q)
