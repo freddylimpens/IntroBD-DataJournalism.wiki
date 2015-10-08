@@ -22,7 +22,7 @@ Les bases de données relationnelles sont encore aujourd'hui incontournables et 
 
 ## 1. Collecter les données
 
-Exploration des différents jeux de données disponibles: sites institutionnels, opendata, etc.
+Exploration des différents jeux de données disponibles: sites institutionnels, opendata, etc. Voir les liens données en Annexe1
 ## 2. Représenter les données
 Différents formats sont utilisés dans le domaine de l'OpenData. NOus avons vu ensemble cette séance:
 * le .CSV (Comma Separated Value): c'est un format texte, i.e ouvrable dans n'importe quel bon éditeur texte puisqu'il n'inclue pas de mise en forme à la différence des formats   traitement de text (ODT, DOC, etc). Un fichier CSV est essentiellement un tableau dans lequel:
