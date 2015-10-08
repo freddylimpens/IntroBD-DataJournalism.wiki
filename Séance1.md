@@ -34,6 +34,7 @@ Différents formats sont utilisés dans le domaine de l'OpenData. NOus avons vu 
 Nous verrons par la suite d'autres formats courants, notamment ceux dédiés aux donnés géoréférencées.  
 
 ## 3. Manipuler les données avec CartoDB
+### Exercice sur Machine  
 * aller suur cartodb.com
 * se creer un compte
 * aller sur https://ressources.data.sncf.com
@@ -42,5 +43,8 @@ Nous verrons par la suite d'autres formats courants, notamment ceux dédiés aux
 * créer un fichier csv et y coller ces 2 col. 
 * récupérer le fichier "referentiel gare voyageurs" sur data.sncf.com
 * normalement le fichier est géocodé par rapport à la colonne "commune", sinon, le faire manuellement en cliquant sur le bouton orange "geo" a côté de la colonne the_geom
+* opérer la fusion des 2 datasets ainsi créés en choisissant pour chaque jeus de données la colonne donnant le nom des gares
+* une fois la fusion effectuée, faite la requête SQL permettant de ne voir que les gares qui ont un chiffre de satisfaction.
+* Trouver des représentations qui permettent de visualiser instantanément les gares ayant le meilleure indice de satisfaction
 
 
