@@ -18,3 +18,12 @@ Les bases du mot clés "SELECT" et les différents opérateurs logiques:
 * IN pour sélection de valeurs dans une liste:
 `` SELECT name, population FROM world
   WHERE name IN ('Denmark', 'Finland', 'Norway', 'Sweden') ``
+
+Détails et exercices en lignes sur http://sqlzoo.net/wiki/SELECT_basics
+Vous êtes vivement encouragé-e-s à faire [le quizz](http://sqlzoo.net/wiki/SELECT_Quiz) pour valider vos acquis!
+
+## Exercice sur CartoDB
+
+* Récupérer sur DataSncf.com le tableau indiquant les gares disposant d'un piano, chargez le sur cartoDB
+* reprenez la carte de la séance1 et ajouter un layer avec les données de présences de piano
+* étudiez quelle est la meilleure fusion de table à faire pour permettre une comparaison plus aisée  
