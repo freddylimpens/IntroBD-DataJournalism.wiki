@@ -6,7 +6,15 @@ Les bases du mot clés "SELECT" et les différents opérateurs logiques:
 * opération sur les variables  
 `` SELECT name, gdp/population FROM world
   WHERE area > 5000000 ``
-* LIKE 
-* ILIKE
-* WHERE x = 'Germany'  
-* opération 
+* < >, combinaison avec les opérateurs logiques AND et OR:  
+`` SELECT name , continent, gdp
+  FROM world
+  WHERE area < 2000
+    AND gdp > 5000000000 ``
+
+* LIKE, ILIKE (idem, insensible à la casse) avec l'expression `%` pour indiquer "n'importe quel charactères", ici n'importe quel nom commançant par "G":
+`` SELECT name FROM world
+  WHERE name ILIKE 'G%' ``
+* IN pour sélection de valeurs dans une liste:
+`` SELECT name, population FROM world
+  WHERE name IN ('Denmark', 'Finland', 'Norway', 'Sweden') ``
