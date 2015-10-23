@@ -19,7 +19,7 @@ Les bases du mot clés "SELECT" et les différents opérateurs logiques:
 `` SELECT name, population FROM world
   WHERE name IN ('Denmark', 'Finland', 'Norway', 'Sweden') ``
 
-Détails et exercices en lignes sur http://sqlzoo.net/wiki/SELECT_basics
+Détails et exercices en lignes sur http://sqlzoo.net/wiki/SELECT_basics (séance2) et sur http://sqlzoo.net/wiki/SQLZOO:SELECT_from_WORLD_Tutorial (séance3)
 Vous êtes vivement encouragé-e-s à faire [le quizz](http://sqlzoo.net/wiki/SELECT_Quiz) pour valider vos acquis!
 
 ## Exercice sur CartoDB
