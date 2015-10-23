@@ -14,13 +14,14 @@ Les bases du mot clés "SELECT" et les différents opérateurs logiques:
 
 * LIKE, ILIKE (idem, insensible à la casse) avec l'expression `%` pour indiquer "n'importe quel charactères", ici n'importe quel nom commançant par "G":
 `` SELECT name FROM world
-  WHERE name ILIKE 'G%' ``
+  WHERE name ILIKE 'G%' ``  
+!Attention! Certaines versions du langage SQL ne connaissent pas la commande `ILIKE` et dans ce cas la commande LIKE ignore la casse. 
 * IN pour sélection de valeurs dans une liste:
 `` SELECT name, population FROM world
   WHERE name IN ('Denmark', 'Finland', 'Norway', 'Sweden') ``
 
 Détails et exercices en lignes sur http://sqlzoo.net/wiki/SELECT_basics (séance2) et sur http://sqlzoo.net/wiki/SQLZOO:SELECT_from_WORLD_Tutorial (séance3)
-Vous êtes vivement encouragé-e-s à faire [le quizz](http://sqlzoo.net/wiki/SELECT_Quiz) pour valider vos acquis!
+Vous êtes vivement encouragé-e-s à faire [le quizz](http://sqlzoo.net/wiki/SELECT_Quiz) pour valider vos acquis. Pour vous entrainer sur les notions basiques couvertes ici, vous trouverez dans [le dépôt de fichier](https://github.com/freddylimpens/IntroBD-DataJournalism) le corrigé pour le tutoriel suivant [SELECT from Nobel table](http://sqlzoo.net/wiki/SELECT_from_Nobel_Tutorial)
 
 ## Exercice sur CartoDB
 
