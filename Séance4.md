@@ -22,5 +22,5 @@ Révisions de notions statistiques:
 ###Interprétation sur jeu de données Satisfaction globale SNCF
 * Calculer les valeurs ci-dessus sur tableur avec les valeurs de satisfaction globales des gares SNCF.
 * Sur CartoDB, avec un jeu de données fusionnant la satisfaction et la présence ou non de piano dans les gares, vérifier si il y a une corrélation entre une *bonne* satisfaction (selon les critères discutés ci-dessu) et la présence d'un piano: Peut-on dire que:
-* Il y a plus de gares satisfaisantes qui ont un piano que de gares satisfaisantes qui n'en ont pas
-* Il y a plus de gares  
+* parmis les gares qui ont un piano, y'en a t'il plus qui sont satisfaisantes ou non satisfaisantes ?
+* il y a corrélation entre la présence d'un piano et une bonne satisfaction ? 
