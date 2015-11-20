@@ -20,6 +20,16 @@ City varchar(255),
 )
 ```
 
+**Exemple 2** En SQLite (avec le logiciel de BD SQLiteMan e.g):
+
+```sql
+CREATE TABLE etudiants_bd (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  nom  varchar(255),
+  prenom varchar(255),
+  email varchar(255)
+);
+``` 
 
 
 
