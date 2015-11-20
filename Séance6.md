@@ -31,6 +31,20 @@ CREATE TABLE etudiants_bd (
 );
 ``` 
 
+** Intérêt ** si on ajoute 2 fois les mêmes valeurs, on aura 2 ids différents ce qui simplifie la suppression des doublons. Ce principe est normalement systématique dans toute base SQL bien formée.
+
+### Contrainte d'unicité
+
+Si on souhaite cependant éviter à tout prix d'avoir certaines valeurs en double (un email par exemple), on peut rajouter la contrainte `UNIQUE`:
+
+```sql
+CREATE TABLE etudiants_bd (
+  id INTEGER PRIMARY KEY,
+  nom varchar(255),
+  prenom varchar(255),
+  email varchar(255) UNIQUE
+);
+```
 
 
 ## Reprise des tables existantes
