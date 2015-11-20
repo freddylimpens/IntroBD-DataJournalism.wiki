@@ -4,7 +4,21 @@
 Notion pivot dans la modélisation SQL, elle permet d'identifier de manière unique un enregistrement(une ligne) dans un tableau. On choisit comme clé primaire généralement un identifiant dont la forme est facilement "controlable":
 
 * une référence dont la génération suit une règle précise, exemple: les 3 première lettre du prénom + le nom séparé par un `_` pour un tableau recensant des personnes.
-* un identifiant sous forme d'un nombre entier, incrémenté automatiquement: c'est l'option généralement choisie, car simple et incluse dans le langage SQL
+* un identifiant sous forme d'un nombre entier, incrémenté automatiquement: c'est l'option généralement choisie, car simple et incluse dans de nombreuses variantes du langage SQL.
+
+**Exemple** Création d'une table avec ID comme clé primaire et auto-incrémentée:**
+
+```sql
+CREATE TABLE Persons
+(
+**ID int NOT NULL AUTO_INCREMENT,**
+LastName varchar(255) NOT NULL,
+FirstName varchar(255),
+Address varchar(255),
+City varchar(255),
+** PRIMARY KEY (ID) **
+)
+```
 
 
 
