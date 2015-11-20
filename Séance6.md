@@ -46,6 +46,22 @@ CREATE TABLE etudiants_bd (
 );
 ```
 
+Maintenant, si j'ajoute une ligne avec le code suivant:
+
+```sql
+INSERT INTO etudiants_bd (nom, prenom, email)
+VALUES ('bergson', 'henry', 'bergsonh@no-log.org')
+```
+
+Et que plus tard, j'ajoute à nouveau un enregistrement avec le même email (sans le prénom par exemple):
+```sql
+INSERT INTO etudiants_bd (nom, email)
+VALUES ('bergson', 'bergsonh@no-log.org')
+```
+Alors j'aurai un message d'erreur du type:
+```
+Query Error: UNIQUE constraint failed: etudiants_bd.email
+```
 
 ## Reprise des tables existantes
 L'objectif est toujours de faire une fusion entre 2 tables afin de pouvoir retrouver la commune associée à un nom de gare dans notre table de satisfaction globale.
