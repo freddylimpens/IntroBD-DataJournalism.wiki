@@ -33,7 +33,7 @@ CREATE TABLE etudiants_bd (
 
 ** Intérêt ** si on ajoute 2 fois les mêmes valeurs, on aura 2 ids différents ce qui simplifie la suppression des doublons. Ce principe est normalement systématique dans toute base SQL bien formée.
 
-### Contrainte d'unicité
+## Contrainte d'unicité
 
 Si on souhaite cependant éviter à tout prix d'avoir certaines valeurs en double (un email par exemple), on peut rajouter la contrainte `UNIQUE`:
 
@@ -71,12 +71,47 @@ L'objectif est toujours de faire une fusion entre 2 tables afin de pouvoir retro
 
 **Exercice:**    
 Reprenez ces 2 tables dans le logiciel de Base de données en effectuant une conversion depuis la table CSV vers le code SQL correspondant
- 
-```sql
 
+## Fusion de tables
+
+### Fusion simple
+Si on prend la table rassemblant les emails des étudiants de notre cours Programmation Créative:
+```sql
+CREATE TABLE prog_crea_etu (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  email varchar(255) UNIQUE
+);
+```
+On peut récupérer les noms prénoms des étudiants qui suivent le cours Programmation Créative:
+
+```sql
+select etudiants_bd.nom, etudiants_bd.prenom, etudiants_bd.email
+FROM etudiants_bd
+INNER JOIN prog_crea_etu
+ON etudiants_bd.email = prog_crea_etu.email
+```
+Si on fait un export CSV, on pourra avoir les données suivantes:
+
+```csv
+"nom", "prenom", "email"
+"bergson", "henry", "bergsonh@no-log.org"
+"cash", "johnny", "cash@gmail.com"
+"kuti", "fela", "fela@kuti.com"
+
+```
+
+### Application données SNCF
+Refaite de la même manière, la fusion de table qui permettait d'avoir une table avec les données suivantes à partir des tables de satisfaction globale et de références des gares SNCF:
+
+- Nom de gare
+- commune de la gare
+- mesure de satisfaction globale de la gare
+
+<!--
+```sql
 SELECT satisfaction_gares_sncf.Satisfaction_globale, gares_sncf.Commune, satisfaction_gares_sncf.Gare
 FROM satisfaction_gares_sncf
 INNER JOIN gares_sncf
 ON Gare LIKE Intitulé_gare
-
 ```
+-->
