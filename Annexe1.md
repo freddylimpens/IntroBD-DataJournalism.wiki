@@ -21,6 +21,7 @@ donnnées "sociales" intéressantes par ex. [Développement Humain communal (IDH
 
 *[VegGuide.org](http://www.vegguide.org/) is a world wide, community-maintained guide to veg-friendly restaurants and shopping.
 * répartition des sources de protéines en Europe : [Daily calorie supply per capita by source](https://open-data.europa.eu/en/data/dataset/LxpPlrYpewpJLfLxKqPtDA)
+
 ## Outils de manipulation, visualisation
 * [cartodb.com](https://cartodb.com/) Cartographie et fusion de tableaux. Voir aussi [les tutoriaux (en anglais)](http://docs.cartodb.com/tutorials.html)
 * [DataWrapper](https://datawrapper.de/gallery/by/vis/maps) Cartographie et graphiques
