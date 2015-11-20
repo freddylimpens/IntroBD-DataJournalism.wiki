@@ -115,3 +115,6 @@ INNER JOIN gares_sncf
 ON Gare LIKE Intitulé_gare
 ```
 -->
+
+## TP
+Sur la thématique de votre choix, construisez 2 tables sur SQLiteMan comportant des données  complémentaires. Proposer une fusion, exportez-la dans une table CSV
