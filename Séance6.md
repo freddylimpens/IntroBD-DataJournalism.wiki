@@ -64,13 +64,13 @@ Query Error: UNIQUE constraint failed: etudiants_bd.email
 ```
 
 ## Reprise des tables existantes
-L'objectif est toujours de faire une fusion entre 2 tables afin de pouvoir retrouver la commune associée à un nom de gare dans notre table de satisfaction globale.
+L'objectif est de faire une fusion entre 2 tables afin de pouvoir retrouver le nom de la commune associée à un nom de gare dans notre table de satisfaction globale.
 
 * Table de satisfaction des gares
 * Table de références des gares SNCF de France
 
 **Exercice:**    
-Reprenez ces 2 tables dans le logiciel de Base de données en effectuant une conversion depuis la table CSV vers le code SQL correspondant
+Reprenez ces 2 tables dans le logiciel de Base de données en effectuant une conversion depuis la table CSV vers le code SQL correspondant (vous pouvez utiliser e.g le site [convertcsv](http://www.convertcsv.com/csv-to-sql.htm))
 
 ## Fusion de tables
 
