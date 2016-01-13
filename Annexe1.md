@@ -37,6 +37,8 @@ donnnées "sociales" intéressantes par ex. [Développement Humain communal (IDH
 - [Monuments historiques en France](https://www.data.gouv.fr/fr/datasets/monuments-historiques-liste-des-immeubles-proteges-au-titre-des-monuments-historiques/) 
 - [Métadonnées offre VOD et SVOD](https://www.data.gouv.fr/fr/datasets/metadonnees-offre-vod-et-svod/)
 - [Offre légale publiée par Hadopi](http://blog.offrelegale.fr/index.php/2014/11/hadopi-met-en-ligne-le-premier-catalogue-vod-open-data-multiplateformes/)
+- LivreHebdo : revu sur les métiers du livre
+
 
 ## Outils de manipulation, visualisation
 * [cartodb.com](https://cartodb.com/) Cartographie et fusion de tableaux. Voir aussi [les tutoriaux (en anglais)](http://docs.cartodb.com/tutorials.html)
