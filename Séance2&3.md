@@ -1,30 +1,32 @@
-## Rappel des notions de bases en SQL
-Les bases du mot clés "SELECT" et les différents opérateurs logiques:
-* =  
-```sql
-SELECT population FROM world
-WHERE name = 'Germany' 
-``` 
-!bien utiliser `''` pour les chaines de charactères
-* opération sur les variables  
-`` SELECT name, gdp/population FROM world
-  WHERE area > 5000000 ``
-* < >, combinaison avec les opérateurs logiques AND et OR:  
-`` SELECT name , continent, gdp
-  FROM world
-  WHERE area < 2000
-    AND gdp > 5000000000 ``
-
-* LIKE, ILIKE (idem, insensible à la casse) avec l'expression `%` pour indiquer "n'importe quel charactères", ici n'importe quel nom commançant par "G":
-`` SELECT name FROM world
-  WHERE name ILIKE 'G%' ``  
-!Attention! Certaines versions du langage SQL ne connaissent pas la commande `ILIKE` et dans ce cas la commande LIKE ignore la casse. 
-* IN pour sélection de valeurs dans une liste:
-`` SELECT name, population FROM world
-  WHERE name IN ('Denmark', 'Finland', 'Norway', 'Sweden') ``
+## Exercices sur SQL
 
 Détails et exercices en lignes sur http://sqlzoo.net/wiki/SELECT_basics (séance2) et sur http://sqlzoo.net/wiki/SQLZOO:SELECT_from_WORLD_Tutorial (séance3)
 Vous êtes vivement encouragé-e-s à faire [le quizz](http://sqlzoo.net/wiki/SELECT_Quiz) pour valider vos acquis. Pour vous entrainer sur les notions basiques couvertes ici, vous trouverez dans [le dépôt de fichier](https://github.com/freddylimpens/IntroBD-DataJournalism) le corrigé pour le tutoriel suivant [SELECT from Nobel table](http://sqlzoo.net/wiki/SELECT_from_Nobel_Tutorial)
+
+
+## Application : collecter, et charger des données réelles
+
+
+
+Suivez les étapes ci-dessous et répondez aux questions ci-après.
+
+- aller sur https://ressources.data.sncf.com
+- récupérer le jeu de données "Baromètre satisfaction client en gare"
+- ouvrir le fichier excel, récupérer (c/c) les valeurs des 2 colonnes : nom de la gare, valeur de satisfaction globale
+- créer un fichier csv et y coller ces 2 col.
+- récupérer le fichier "referentiel gare voyageurs" sur data.sncf.com
+- normalement le fichier est géocodé par rapport à la colonne "commune", sinon, le faire manuellement en cliquant sur le bouton orange "geo" a côté de la colonne the_geom
+- opérer la fusion des 2 datasets ainsi créés en choisissant pour chaque jeus de données la colonne donnant le nom des gares
+- une fois la fusion effectuée, faite la requête SQL permettant de ne voir que les gares qui ont un chiffre de satisfaction:  
+`
+SELECT * FROM voyageurs_merge WHERE satisfaction_globale IS NOT NULL
+`
+
+** Questions **
+
+- Renseignez le lien vers la cartographie que vous avez réalisée, puis répondez aux questions suivantes:
+- Trouver des représentations qui permettent de visualiser instantanément les gares ayant le meilleure indice de satisfaction. inspecter les résultat, et compter combien de résultats sont affichés par rapport aux nombres de gares pour lesquelles vous avez un chiffre de satisfaction.
+- Que constatez-vous ? Pourquoi ? (aidez-vous de requêtes SQL pour compter les résultats)
 
 ## Exercice sur CartoDB
 
