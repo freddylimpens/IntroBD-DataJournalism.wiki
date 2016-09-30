@@ -61,7 +61,7 @@ C'est un format texte, i.e ouvrable dans n'importe quel bon éditeur texte puisq
 
 Le format Excel pour un tableur est très diffusé. Attention il faut très souvent retraiter ce format et extraire les données des feuillets en autant de fichier .CSV pour une exploitation des données.
 
-### JSON (JavaScript Objet Notation)
+### JSON (JavaScript Object Notation)
 On sort de la représentation de type "tableau", mais le .JSON est le format d'échange de données sur le Web par excellence, car c'est un format utilisable par des "machines" (une application Web par exemple). En JSON, les données sont représentées sous forme "d'objets" ayant différents "champs" décrivant les propriétés de chaque item. La grande différence avec les tableaux c'est qu'un champ peut être décrit avec plusieurs "sous-champs", ce qui se traduit plus difficilement avec un tableau.
 
 ## Notions de bases en SQL
@@ -87,13 +87,13 @@ SELECT ville, revenu/1000 FROM communes
 * < >, combinaison avec les opérateurs logiques AND et OR:  
 
 ```sql
- SELECT name , area, gdp
-  FROM world
-  WHERE area < 2000
+ SELECT people, income, population, gdp
+  FROM data
+  WHERE income < 2000
     AND gdp > 5000000000
 
-    SELECT name
-     FROM world
+    SELECT people, income, population, gdp
+     FROM data
      WHERE population > 100000000
        OR gdp> 20000000
 ```
@@ -114,3 +114,10 @@ SELECT ville, revenu/1000 FROM communes
  SELECT name, population FROM world
   WHERE name IN ('Denmark', 'Finland', 'Norway', 'Sweden') 
 ```
+
+
+
+## Exercices d'application
+
+- http://sqlzoo.net/wiki/SELECT_basics
+- http://sqlzoo.net/wiki/SELECT_from_WORLD_Tutorial
