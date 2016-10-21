@@ -50,9 +50,3 @@ Vous allez créer une carte permettant de visualiser les 50 villes concentrant l
 - vous pouvez aussi choisir de "mapper" la taille ou la couleur des points sur une des colommnes; choisissez la colonne la plus pertinente
 - continuer en ajustant les paramètres de visualisation, notamment la graduation des couleurs en fonction de la valeur de concentration de richesse
 - ajustez également la légende pour afficher au survol des points la nom de la commune et la valeur de concentration de richesse
-
-
-## Pour aller plus loin
-
-- Trouver la requête permettant de cumuler le nombre de redevables à l'ISF par département puis par région. Utilisez la function SUM et le mot clé GROUP BY.
-- exporter ces 2 tableaux et faites en une visualisation sur datawrapper.de
