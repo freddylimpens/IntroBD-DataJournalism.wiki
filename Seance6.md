@@ -75,7 +75,7 @@ Suivez les étapes ci-dessous et répondez aux questions ci-après.
 - ouvrir le fichier excel, récupérer (c/c) les valeurs des 2 colonnes : nom de la gare, valeur de satisfaction globale
 - créer un fichier csv et y coller ces 2 col.
 - récupérer le fichier "referentiel gare voyageurs" sur data.sncf.com
-- utiliser un outils de conversion CSV to SQL pour générer le code SQL de chaque tableau
+- utiliser un outils de conversion CSV to SQL pour générer le code SQL de chaque tableau (e.g [convertcsv.com](http://www.convertcsv.com/csv-to-sql.htm) ou [codebeautify.org/csv-to-sql-converter](http://codebeautify.org/csv-to-sql-converter))
 - chargez ces 2 tableaux dans le client SQLiteMan en exécutant ligne à ligne les exports SQL générés précédemment
 - opérer la fusion des 2 datasets ainsi créés en choisissant pour chaque jeux de données la colonne donnant le nom des gares
 - effectuez une cartographie visualisant les gares ayant une valeur de satisfaction
