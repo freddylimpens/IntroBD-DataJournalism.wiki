@@ -38,7 +38,7 @@ VALUES ('sartre', 'jps@gmail.com')
 
 ## Effacer des valeurs
 ```sql
-DELETE FROM etudiants_cours_bd
+DELETE FROM etudiants_bd
 WHERE nom LIKE 'sartre';
 ```
 

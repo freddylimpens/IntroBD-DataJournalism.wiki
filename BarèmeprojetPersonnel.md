@@ -17,4 +17,4 @@ et faisant appel aux techniques vues en cours. Le rendu attendu est le suivant:
 du langage SQL à une base de donnée de votre propre confection.
 - un rapport de 2pp minimum explicitant le choix du jeu de donnée ou la manière de le confectionner, et le résultats des analyses que vous aurez réussi à en tirer.
 
-**Ce projet comptera pour 60% de la note finale à cette UE.**
+**Ce projet comptera pour 50% de la note finale à cette UE.**
